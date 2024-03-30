@@ -21,7 +21,9 @@ Favor implementar o programa conforme
 projeto ao lado.
 
 Enter the number of products: 3
+
 Product #1 data:
+
 Common, used or imported (c/u/i)? i
 Name: Tablet
 Price: 260.00
