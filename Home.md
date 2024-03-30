@@ -22,7 +22,7 @@ projeto ao lado.
 
 Enter the number of products: 3
 
-Product #1 data:
+**Product #1 data:**
 
 Common, used or imported (c/u/i)? i
 
@@ -32,7 +32,7 @@ Price: 260.00
 
 Customs fee: 20.00
 
-Product #2 data:
+**Product #2 data:**
 
 Common, used or imported (c/u/i)? c
 
@@ -40,7 +40,7 @@ Name: Notebook
 
 Price: 1100.00
 
-Product #3 data:
+**Product #3 data:**
 
 Common, used or imported (c/u/i)? u
 
@@ -57,3 +57,4 @@ Tablet $ 280.00 (Customs fee: $ 20.00)
 Notebook $ 1100.00
 
 Iphone (used) $ 400.00 (Manufacture date: 15/03/2017)
+teste
